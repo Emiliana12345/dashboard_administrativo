@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Productos DummyJSON</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Tienda de Productos con DummyJSON</h1>
+  <!-- Buscador -->
+  <div class="buscador">
+    <input type="text" id="inputBuscar" placeholder="Buscar productos...">
+    <button id="btnBuscar">Buscar</button>
+    <a href="agregar.html">
+  <button>+ Nuevo Producto</button>
+</a>
+</header>
+
+
+<!-- Filtros -->
+<div class="filtros-buscador">
+  <label>Categoría:</label>
+  <select id="selectCategoria">
+    <option value="">Todas las categorías</option>
+  </select>
+
+  <label>Ordenar por:</label>
+  <select id="ordenar">
+    <option value="">Ordenar</option>
+    <option value="price-asc">Precio: De menor a mayor</option>
+    <option value="price-desc">Precio: De mayor a menor</option>
+    <option value="title-asc">Título A-Z</option>
+    <option value="title-desc">Título Z-A</option>
+  </select>
+</div>
+
+<section class="seccion-productos">
+  <div class="contenedor-tabla">
+    <table class="tabla-productos" id="tablaProductos">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Foto</th>
+          <th>Título</th>
+          <th>Precio</th>
+          <th>Categoría</th>
+          <th>Stock</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- JS inserta filas aquí -->
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+<!-- Paginación -->
+<div class="paginacion">
+  <button id="btnPrev">⬅ Anterior</button>
+  <div id="numerosPaginas" class="numeros-paginas"></div>
+  <button id="btnNext">Siguiente ➡</button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

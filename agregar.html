@@ -1,0 +1,69 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Agregar producto</title>
+  <link rel="stylesheet" href="agregar.css">
+</head>
+<body>
+  <header class="header">
+        <h1>Agregar producto</h1>
+        <a href="index.html" class="btn-volver">⬅ Volver</a>
+  </header>
+
+  <main class="main-agregar">
+    <h1>+ Nuevo Producto</h1>
+
+    <div class="form-group">
+      <label>Nombre del producto:</label>
+      <input type="text" id="title" placeholder="Ej. iPhone 15" required>
+    </div>
+
+    <div class="form-group">
+      <label>Precio ($):</label>
+      <input type="number" id="price" placeholder="0.00" required>
+    </div>
+
+    <div class="form-group">
+      <label>Stock:</label>
+      <input type="number" id="stock" placeholder="100" required>
+    </div>
+
+    <div class="form-group">
+      <label>Categoría:</label>
+      <select id="category" required>
+        <option value="">Seleccionar categoría</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Marca:</label>
+      <input type="text" id="brand" placeholder="Apple, Samsung, etc" required>
+    </div>
+
+    <div class="form-group">
+      <label>Descripción:</label>
+      <textarea id="description" rows="4" placeholder="Descripción del producto..."></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>URL de la imagen:</label>
+      <input type="text" id="image" placeholder="https://..." required>
+    </div>
+    <div class="botones">
+        <button type="button" id="btnCancelar" class="btn-cancelar">Cancelar</button>
+        <button class="btn-guardar" onclick="crearproducto()">Guardar Producto</button>
+    </div>
+
+
+    <div id="mensaje-exito" class="mensaje-exito" style="display:none;"></div>
+    <script src="agregar.js"></script> 
+  </main>
+</body>
+</html>
+
+
+
+
